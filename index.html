@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>LoopMizer Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; background: #f7f8fb; color: #1c1f2a; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif; line-height: 1.65; font-size: 17px; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 1.3rem; margin: 2.2em 0 0.5em; line-height: 1.3; }
+  h3 { font-size: 1.05rem; margin: 1.4em 0 0.3em; }
+  p, li { margin: 0.5em 0; }
+  ul { padding-left: 1.3em; }
+  .meta { color: #555c6e; font-size: 0.95rem; margin-bottom: 1.6em; }
+  .summary { background: #eceffb; border-left: 4px solid #6f86e8; border-radius: 8px; padding: 14px 18px; }
+  a { color: #3450c8; }
+  footer { margin-top: 3em; padding-top: 1.2em; border-top: 1px solid #d8dbe6; color: #555c6e; font-size: 0.95rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0c0e16; color: #e6e8f0; }
+    .meta, footer { color: #a0a8c0; }
+    .summary { background: #171a28; border-left-color: #9ab4ff; }
+    a { color: #9ab4ff; }
+    footer { border-top-color: #262a3a; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>LoopMizer Privacy Policy</h1>
+<p class="meta">Effective date: 22 December 2026<br>
+Developer: Malik Khurram<br>
+App: LoopMizer for Android (package <code>io.github.malikkhurram.routines</code>)<br>
+Contact: <a href="mailto:simpliloop.apps@gmail.com">simpliloop.apps@gmail.com</a></p>
+
+<div class="summary">
+<p><strong>The short version</strong></p>
+<ul>
+<li>LoopMizer is local-first. It has no user account and no sign-in.</li>
+<li>LoopMizer has no ads and contains no third-party analytics or tracking SDKs.</li>
+<li>We run no server for LoopMizer. We do not receive your routines, settings, or activity.</li>
+<li>Data leaves your phone only in the cases described below: Google Play purchases, connections you set up yourself to your own Home Assistant server or a web address, diagnostic reports you choose to share, and Android's own backup to your Google account.</li>
+</ul>
+</div>
+
+<h2>1. Who we are</h2>
+<p>LoopMizer is developed and published by Malik Khurram. In this policy, "we" and "us" mean Malik Khurram. For any privacy question, write to <a href="mailto:simpliloop.apps@gmail.com">simpliloop.apps@gmail.com</a>.</p>
+
+<h2>2. What LoopMizer stores on your phone</h2>
+<p>LoopMizer keeps the following in its private storage on your device:</p>
+<ul>
+<li>the routines you create, including their triggers, conditions and actions;</li>
+<li>a history of recent routine runs and their results, so the app can show you what happened and why;</li>
+<li>your app settings and setup progress;</li>
+<li>a record of whether Expert is unlocked, including the purchase token provided by Google Play;</li>
+<li>connection details you enter for Home Assistant or web request actions, such as server addresses and access tokens.</li>
+</ul>
+<p>We do not receive any of this. It is removed when you clear LoopMizer's storage or uninstall the app.</p>
+
+<h2>3. What can leave your phone</h2>
+
+<h3>3.1 Purchases through Google Play</h3>
+<p>Expert is an optional one-time lifetime purchase. Payments are processed exclusively by Google Play Billing. Google handles your payment details and purchase records under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We never see your card or payment details. As the seller, we can see Google Play sales reports, such as order counts and country, but not your payment details.</p>
+
+<h3>3.2 Home Assistant and Web Request actions</h3>
+<p>If you create a routine with a Home Assistant or Web Request action, LoopMizer connects only to the server address you explicitly enter, and only when that routine runs. The request goes directly from your phone to that address. We do not receive it and cannot see it. What a request contains depends on what you configure, such as the address, headers, body and any values you add. The server you choose receives that information and handles it under its own privacy practices. Only use servers and addresses you trust.</p>
+
+<h3>3.3 Diagnostic reports you share</h3>
+<p>LoopMizer can create an optional diagnostic report to help with support. The report leaves your phone only if you tap Share and choose where to send it. Diagnostic reports exclude passwords, access tokens and routine names. If you send a report to us, we use it only to investigate and fix the problem.</p>
+
+<h3>3.4 Android backup</h3>
+<p>If Android backup is turned on for your device, Android Auto Backup may copy LoopMizer data to your own Google account backup. LoopMizer's backup rules include only <code>routines.db</code> (your routines and run history) and <code>loopmizer_ui.xml</code> (your app settings). Home Assistant tokens and web secrets are not included in the backup. The backup is held by Google in your account, and we cannot access it.</p>
+
+<h3>3.5 Support emails</h3>
+<p>If you email us, we receive your email address and whatever you write. We use it only to reply and to help with your issue.</p>
+
+<h2>4. Permissions and access LoopMizer may ask for</h2>
+<p>LoopMizer asks for access only when a routine or feature needs it, and explains why first. These permissions let LoopMizer work on your phone. They do not send anything to us.</p>
+<ul>
+<li><strong>Location (while using the app):</strong> <code>ACCESS_FINE_LOCATION</code> and <code>ACCESS_COARSE_LOCATION</code> are requested only if you set up a routine that uses a Wi-Fi network name, or a Remember where you parked routine. Android requires location permission for an app to read the Wi-Fi network name. Location is used on your phone for these features. LoopMizer version 1.0 does not request background location. Sunrise and sunset routines use a city name you type, not your location.</li>
+<li><strong>Notification access (Notification Listener):</strong> lets notification-based routines react to notifications on your phone. Notifications are processed on your device.</li>
+<li><strong>Alarms &amp; reminders (exact alarms):</strong> lets time-based routines run at the minute you chose.</li>
+<li><strong>Foreground service:</strong> a special-use foreground service keeps routines that are waiting for their triggers ready to run. It works locally on your device.</li>
+<li><strong>Usage access:</strong> lets routines react when an app is opened. App usage is read on your device.</li>
+<li><strong>Notifications:</strong> lets LoopMizer show routine results and alerts that a routine needs attention.</li>
+<li><strong>Do Not Disturb access:</strong> lets a routine turn Do Not Disturb on or off.</li>
+<li><strong>Battery settings:</strong> lets you allow LoopMizer to keep running reliably in the background.</li>
+<li><strong>Start after restart:</strong> lets LoopMizer set up your routines again after your phone restarts.</li>
+<li><strong>Internet and network state:</strong> used for Google Play purchases and for Home Assistant or web request actions you set up.</li>
+</ul>
+<p>LoopMizer version 1.0 does not include an Accessibility Service.</p>
+
+<h2>5. What we don't do</h2>
+<ul>
+<li>We don't sell your data.</li>
+<li>We don't show ads.</li>
+<li>We don't use analytics, tracking or advertising SDKs.</li>
+<li>We don't build profiles about you or track you across apps.</li>
+<li>We don't require an account.</li>
+</ul>
+
+<h2>6. How long data is kept</h2>
+<ul>
+<li><strong>On your phone:</strong> until you delete it, clear LoopMizer's storage, or uninstall the app.</li>
+<li><strong>Support emails and diagnostic reports you send us:</strong> up to 12 months after we close the conversation, unless you ask us to delete them sooner.</li>
+<li><strong>Google Play purchase records and Android backups:</strong> kept by Google under its own policies and your account settings.</li>
+</ul>
+
+<h2>7. Deleting your data</h2>
+<p>We hold none of your app data on our side. To remove everything LoopMizer stores on your phone, clear its storage in Android settings or uninstall it. To ask us to delete an email conversation or a diagnostic report you sent us, write to <a href="mailto:simpliloop.apps@gmail.com">simpliloop.apps@gmail.com</a>. You can manage Google Play purchases and device backups in your Google Account.</p>
+
+<h2>8. Security</h2>
+<p>LoopMizer's data is kept in private app storage, which other apps cannot read on a normal, non-rooted Android phone. Connections made by Google Play use encrypted transport. No system is perfectly secure, so keep your phone updated and locked, and only connect routines to servers you trust.</p>
+
+<h2>9. Children</h2>
+<p>LoopMizer is not designed for or directed at children. We do not knowingly collect personal information from children. If you believe a child has sent us personal information, contact us and we will delete it.</p>
+
+<h2>10. Your rights</h2>
+<p>You may have rights over personal data we hold, such as an email you sent us:</p>
+<ul>
+<li><strong>European Economic Area &amp; Switzerland:</strong> access, correction, erasure, restriction, portability, objection under the GDPR / FADP, and the right to lodge a complaint with your local data protection authority.</li>
+<li><strong>United Kingdom:</strong> access, correction, deletion, restriction and objection, and the right to complain to the Information Commissioner's Office.</li>
+<li><strong>Australia:</strong> access and correction under the Australian Privacy Principles, and the right to complain to the Office of the Australian Information Commissioner.</li>
+<li><strong>United States:</strong> where state law gives you rights, such as in California, you may ask us to access or delete your information. We do not sell or share personal information for advertising.</li>
+</ul>
+<p>To make a request, write to <a href="mailto:simpliloop.apps@gmail.com">simpliloop.apps@gmail.com</a>.</p>
+
+<h2>11. Changes to this policy</h2>
+<p>If we change this policy, we will update the effective date above. If a change affects what leaves your phone, we will also tell you in the app.</p>
+
+<footer>Malik Khurram · <a href="mailto:simpliloop.apps@gmail.com">simpliloop.apps@gmail.com</a></footer>
+</main>
+</body>
+</html>
